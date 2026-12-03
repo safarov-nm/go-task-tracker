@@ -1,7 +1,7 @@
 gen/
 /out/
-server
-client
+/server
+/client
 *.exe
 
 .env
